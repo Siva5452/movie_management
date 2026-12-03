@@ -1,0 +1,15 @@
+#token
+###
+POST http://127.0.0.1:8000/token/
+Content-Type: application/json
+
+{
+    "username":"movie",
+    "password":"movie@123"
+}
+
+#lis movie
+###
+GET  http://127.0.0.1:8000/movies?limit=5&offset=10
+Accept: application/json
+Authorization: Token 42aecb8bdafef0f0f06f25d6988778336d97dbee
